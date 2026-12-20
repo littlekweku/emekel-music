@@ -57,6 +57,19 @@
     <div class="full-timeline"><span id="full-current">0:00</span><input id="full-seek" type="range" min="0" max="1000" value="0"><span id="full-duration">0:00</span></div>
   </div>
   <div id="toast" class="toast" role="status"></div>
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+      navigator.serviceWorker.register("./sw.js")
+        .then(registration => {
+          console.log("Emekel Music service worker registered:", registration.scope);
+        })
+        .catch(error => {
+          console.error("Service worker registration failed:", error);
+        });
+    });
+  }
+  </script>
   <script src="app.js"></script>
 </body>
 </html>
