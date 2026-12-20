@@ -1,0 +1,27 @@
+{
+  "id": "./",
+  "name": "Emekel Music",
+  "short_name": "Emekel Music",
+  "description": "Your personal offline music library.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#101010",
+  "theme_color": "#101010",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": ["music", "entertainment"],
+  "icons": [
+    {"src": "./icons/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}
+  ],
+  "shortcuts": [
+    {"name": "Your library", "short_name": "Library", "url": "./#library"},
+    {"name": "Favourites", "short_name": "Favourites", "url": "./#favourites"}
+  ],
+  "file_handlers": [
+    {"action": "./#library", "accept": {"audio/*": [".mp3", ".wav", ".flac", ".aac", ".m4a", ".ogg", ".opus", ".webm"]}}
+  ],
+  "prefer_related_applications": false
+}
