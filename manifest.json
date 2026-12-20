@@ -17,7 +17,7 @@
     "navigate-existing", "focus-existing"]}
   "categories": ["music", "entertainment"],
   "icons": [
-    {"src": "./icons/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}
+    {"src": "./favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}
   ],
   "shortcuts": [
     {"name": "Your library", "short_name": "Library", "url": "./#library"},
