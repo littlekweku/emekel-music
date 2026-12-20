@@ -17,8 +17,8 @@
         
         <div class="top-title" id="top-title">Home</div>
         <div class="top-actions">
-          <button class="button button-quiet" id="import-button"><svg class="ui-icon"><use href="./icons/ui-icons.svg#plus"/></svg> Import music</button>
-          <div class="settings-menu-wrap"><button class="button button-quiet" id="settings-menu-toggle" aria-label="More options" aria-expanded="false"><svg class="ui-icon"><use href="./icons/ui-icons.svg#more"/></svg></button><div class="settings-menu hidden" id="settings-menu"><button id="open-settings">Settings</button><button id="menu-import-folder">Import folder</button><button id="menu-about">About Emekel Music</button></div></div>
+          <button class="button button-quiet" id="import-button"><svg class="ui-icon"><use href="./ui-icons.svg#plus"/></svg> Import music</button>
+          <div class="settings-menu-wrap"><button class="button button-quiet" id="settings-menu-toggle" aria-label="More options" aria-expanded="false"><svg class="ui-icon"><use href="./ui-icons.svg#more"/></svg></button><div class="settings-menu hidden" id="settings-menu"><button id="open-settings">Settings</button><button id="menu-import-folder">Import folder</button><button id="menu-about">About Emekel Music</button></div></div>
           <input id="file-input" type="file" accept="audio/*,.mp3,.wav,.flac,.aac,.m4a,.ogg,.opus,.webm" multiple hidden>
           <input id="folder-input" type="file" accept="audio/*" webkitdirectory directory multiple hidden>
         </div>
@@ -28,31 +28,31 @@
   </div>
 
   <nav class="bottom-nav" aria-label="Main navigation">
-    <button data-page="home" class="active"><svg class="nav-icon"><use href="./icons/ui-icons.svg#home"/></svg><span>Home</span></button>
-    <button data-page="explore"><svg class="nav-icon"><use href="./icons/ui-icons.svg#compass"/></svg><span>Explore</span></button>
-    <button data-page="search"><svg class="nav-icon"><use href="./icons/ui-icons.svg#search"/></svg><span>Search</span></button>
-    <button data-page="library"><svg class="nav-icon"><use href="./icons/ui-icons.svg#library"/></svg><span>Library</span></button>
-    <button data-page="soundprint"><svg class="nav-icon"><use href="./icons/ui-icons.svg#soundprint"/></svg><span>Soundprint</span></button>
+    <button data-page="home" class="active"><svg class="nav-icon"><use href="./ui-icons.svg#home"/></svg><span>Home</span></button>
+    <button data-page="explore"><svg class="nav-icon"><use href="./ui-icons.svg#compass"/></svg><span>Explore</span></button>
+    <button data-page="search"><svg class="nav-icon"><use href="./ui-icons.svg#search"/></svg><span>Search</span></button>
+    <button data-page="library"><svg class="nav-icon"><use href="./ui-icons.svg#library"/></svg><span>Library</span></button>
+    <button data-page="soundprint"><svg class="nav-icon"><use href="./ui-icons.svg#soundprint"/></svg><span>Soundprint</span></button>
   </nav>
 
   <section class="player-bar" id="player-bar" aria-label="Persistent music player">
     <button class="now-playing" id="open-full-player" title="Open full player" aria-label="Open full player">
-      <span class="cover-mini" aria-hidden="true"><svg class="cover-icon"><use href="./icons/ui-icons.svg#music"/></svg></span>
+      <span class="cover-mini" aria-hidden="true"><svg class="cover-icon"><use href="./ui-icons.svg#music"/></svg></span>
       <span class="track-meta"><strong id="mini-title">Nothing playing</strong><small id="mini-artist">Choose a song to begin</small></span>
     </button>
-    <button id="play-pause" class="play-button mini-play" title="Play or pause" aria-label="Play or pause"><svg class="play-icon"><use href="./icons/ui-icons.svg#play"/></svg></button>
+    <button id="play-pause" class="play-button mini-play" title="Play or pause" aria-label="Play or pause"><svg class="play-icon"><use href="./ui-icons.svg#play"/></svg></button>
     <audio id="audio-player" preload="metadata"></audio>
   </section>
 
   <div class="full-player hidden" id="full-player">
     <button class="close-player" id="close-full-player">↓</button>
-    <div class="full-cover"><img src="./icons/fingerprint-mark.svg" alt="Emekel Music fingerprint"></div>
+    <div class="full-cover"><img src="./fingerprint-mark.svg" alt="Emekel Music fingerprint"></div>
     <p class="eyebrow">NOW PLAYING</p>
     <h1 id="full-title">Nothing playing</h1>
     <p id="full-artist">Choose a song to begin</p>
     <div class="full-controls">
-      <button id="full-shuffle" aria-label="Shuffle"><svg class="ui-icon"><use href="./icons/ui-icons.svg#shuffle"/></svg></button><button id="full-previous" aria-label="Previous"><svg class="ui-icon"><use href="./icons/ui-icons.svg#previous"/></svg></button>
-      <button id="full-play" class="play-button" aria-label="Play"><svg class="play-icon"><use href="./icons/ui-icons.svg#play"/></svg></button><button id="full-next" aria-label="Next"><svg class="ui-icon"><use href="./icons/ui-icons.svg#next"/></svg></button><button id="full-repeat" aria-label="Repeat"><svg class="ui-icon"><use href="./icons/ui-icons.svg#repeat"/></svg></button>
+      <button id="full-shuffle" aria-label="Shuffle"><svg class="ui-icon"><use href="./ui-icons.svg#shuffle"/></svg></button><button id="full-previous" aria-label="Previous"><svg class="ui-icon"><use href="./ui-icons.svg#previous"/></svg></button>
+      <button id="full-play" class="play-button" aria-label="Play"><svg class="play-icon"><use href="./ui-icons.svg#play"/></svg></button><button id="full-next" aria-label="Next"><svg class="ui-icon"><use href="./ui-icons.svg#next"/></svg></button><button id="full-repeat" aria-label="Repeat"><svg class="ui-icon"><use href="./ui-icons.svg#repeat"/></svg></button>
     </div>
     <div class="full-timeline"><span id="full-current">0:00</span><input id="full-seek" type="range" min="0" max="1000" value="0"><span id="full-duration">0:00</span></div>
   </div>
