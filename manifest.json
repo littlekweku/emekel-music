@@ -29,21 +29,21 @@
   "screenshots": [
   {
     "src": "home.png",
-    "sizes": "1080x1920",
+    "sizes": "720x1319",
     "type": "image/png",
     "form_factor": "narrow",
     "label": "Emekel Music Home"
   },
   {
     "src": "soundprint.png",
-    "sizes": "1080x1920",
+    "sizes": "720x1322",
     "type": "image/png",
     "form_factor": "narrow",
     "label": "Soundprint"
   },
   {
     "src": "library.png",
-    "sizes": "1080x1920",
+    "sizes": "720x1311",
     "type": "image/png",
     "form_factor": "narrow",
     "label": "Music Library"
