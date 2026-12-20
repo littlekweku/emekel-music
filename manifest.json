@@ -1,7 +1,7 @@
 {
   "id": "./",
   "name": "Emekel Music",
-  "short_name": "Emekel Music",
+  "short_name": "theUniverse",
   "description": "Your personal offline music library.",
   "start_url": "./",
   "scope": "./",
@@ -14,7 +14,7 @@
   "dir": "ltr",
   "launch_handler": {
     "client_mode": [
-    "navigate-existing", "focus-existing"]}
+    "navigate-existing", "focus-existing"]},
   "categories": ["music", "entertainment"],
   "icons": [
     {"src": "./favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}
