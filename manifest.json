@@ -26,6 +26,29 @@
     {"name": "Your library", "short_name": "Library", "url": "./#library"},
     {"name": "Favourites", "short_name": "Favourites", "url": "./#favourites"}
   ],
+  "screenshots": [
+  {
+    "src": "home.png",
+    "sizes": "1080x1920",
+    "type": "image/png",
+    "form_factor": "narrow",
+    "label": "Emekel Music Home"
+  },
+  {
+    "src": "soundprint.png",
+    "sizes": "1080x1920",
+    "type": "image/png",
+    "form_factor": "narrow",
+    "label": "Soundprint"
+  },
+  {
+    "src": "library.png",
+    "sizes": "1080x1920",
+    "type": "image/png",
+    "form_factor": "narrow",
+    "label": "Music Library"
+  }
+],
   "file_handlers": [
     {"action": "./#library", "accept": {"audio/*": [".mp3", ".wav", ".flac", ".aac", ".m4a", ".ogg", ".opus", ".webm"]}}
   ],
