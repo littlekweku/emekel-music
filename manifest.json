@@ -12,6 +12,9 @@
   "theme_color": "#101010",
   "lang": "en",
   "dir": "ltr",
+  "launch_handler": {
+    "client_mode": [
+    "navigate-existing", "focus-existing"]}
   "categories": ["music", "entertainment"],
   "icons": [
     {"src": "./icons/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}
