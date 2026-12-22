@@ -55,7 +55,7 @@ button:active{filter:brightness(1.08)}
 .sidebar{display:none!important}
 .main{margin:0!important;width:100%!important;min-height:100vh;padding:26px 5% calc(var(--player) + var(--nav-height) + 30px)!important}
 .topbar{padding-left:0!important;padding-right:0!important}
-.bottom-nav{position:fixed;z-index:11;left:0;right:0;bottom:var(--player);height:var(--nav-height);display:flex;align-items:center;justify-content:center;gap:clamp(8px,2.5vw,34px);padding:0 12px;background:#141413;border-top:1px solid var(--border);overflow-x:auto;scrollbar-width:none}
+.bottom-nav{position:fixed;z-index:11;left:0;right:0;bottom:0;height:var(--nav-height);display:flex;align-items:center;justify-content:center;gap:clamp(8px,2.5vw,34px);padding:0 12px;background:#141413;border-top:1px solid var(--border);overflow-x:auto;scrollbar-width:none}
 .bottom-nav::-webkit-scrollbar{display:none}
 .bottom-nav button{flex:0 0 auto;border:0;background:transparent;color:var(--muted);padding:10px 8px;font-size:11px;white-space:nowrap;border-radius:6px}
 .bottom-nav button.active,.bottom-nav button:hover{color:var(--accent);background:transparent}
